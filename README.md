@@ -86,8 +86,8 @@ sequenceDiagram
     A->>S: emit("signal", B.id, SDP Answer)
     S-->>B: emit("signal", A.id, SDP Answer)
 
-    A<-->B: Exchange ICE candidates via "signal"
-    A<==>B: Direct WebRTC P2P Media (Video, Audio, Screen Share)
+    A<<-->>B: Exchange ICE candidates via "signal"
+    A<<->>B: Direct WebRTC P2P Media (Video, Audio, Screen Share)
 ```
 
 ---
