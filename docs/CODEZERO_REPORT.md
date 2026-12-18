@@ -107,3 +107,11 @@ I distinguish between functionality observed in the deployed application, code i
 - AI-assisted code review can help identify areas that deserve further investigation.
 - Limited AI resources can be supplemented with independent development and debugging.
 - Developers remain responsible for reviewing, validating, and understanding the final implementation.
+
+## 6. Screenshots (CodeZero Review Proof)
+
+### Project Analysis & Final Assessment
+![CodeZero Project Analysis](screenshots/01-codezero-project-analysis.jpg)
+
+### Security Review Findings
+![CodeZero Security Review](screenshots/02-codezero-security-review.jpg)
